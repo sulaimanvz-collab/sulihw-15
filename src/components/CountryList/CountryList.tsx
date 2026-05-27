@@ -1,3 +1,5 @@
+import "./CountryList.css";
+
 import type { CountryShort } from "../../types";
 
 interface Props {
@@ -7,15 +9,12 @@ interface Props {
 
 const CountryList = ({ countries, onSelectCountry }: Props) => {
   return (
-    <div>
+    <div className="CountryList">
       {countries.map((country) => (
         <div
+          className="CountryItem"
           key={country.alpha3Code}
           onClick={() => onSelectCountry(country.alpha3Code)}
-          style={{
-            cursor: "pointer",
-            marginBottom: "10px",
-          }}
         >
           {country.name}
         </div>

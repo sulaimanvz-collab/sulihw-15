@@ -1,3 +1,5 @@
+import "./CountryInfo.css";
+
 import type { Country } from "../../types";
 
 interface Props {
@@ -11,7 +13,7 @@ const CountryInfo = ({ country, borders }: Props) => {
   }
 
   return (
-    <div>
+    <div className="CountryInfo">
       <h1>{country.name}</h1>
 
       <img src={country.flags.png} alt={country.name} width="200" />
@@ -27,7 +29,7 @@ const CountryInfo = ({ country, borders }: Props) => {
       <h3>Borders with:</h3>
 
       {borders.length > 0 ? (
-        <ul>
+        <ul className="BordersList">
           {borders.map((border) => (
             <li key={border}>{border}</li>
           ))}

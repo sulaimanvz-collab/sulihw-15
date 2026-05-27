@@ -1,0 +1,27 @@
+.CountryInfo {
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #dcdcdc;
+  background: #fafafa;
+}
+
+.CountryInfo img {
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.CountryInfo h1 {
+  margin-bottom: 15px;
+}
+
+.CountryInfo p {
+  margin: 10px 0;
+}
+
+.BordersList {
+  padding-left: 20px;
+}
+
+.BordersList li {
+  margin-bottom: 5px;
+}
